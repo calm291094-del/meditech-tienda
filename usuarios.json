@@ -31,5 +31,14 @@
     "email": "kare@nauta.cu",
     "role": "user",
     "created_at": "2026-09-17T14:01:13.100Z"
+  },
+  {
+    "id": 1797252577841,
+    "username": "kalm",
+    "password_hash": "$2a$10$RH6OJIKBrk5JnTL07jJWC.jexioQSWEkT56B.iH51iPVm.MjlYewK",
+    "name": "carlos",
+    "email": "klorenzo29@nauta.cu",
+    "role": "user",
+    "created_at": "2026-12-14T12:49:37.841Z"
   }
 ]
